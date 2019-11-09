@@ -1,0 +1,28 @@
+## Current Features ##
+----
+- Booting
+  - Grub
+  - Qemu
+- GDT
+  - All memory is ring 0
+  - All memory is ring 3
+- IDT
+- Exception handling
+  - Div by zero
+  - Double Fault
+  - Etc.
+- Interrupts
+  - Keyboard
+  - Timer
+- Keyboard input
+  - PS/2
+- Dynamic Memory
+  - Heap
+  - Malloc/Free
+  - New/Delete
+- Data display
+  - VGA video
+    - Direct video memory
+  - Debug logging
+    - Qemu serial port
+  - Custom Printf function
