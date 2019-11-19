@@ -3,6 +3,7 @@
 - Booting
   - Grub
   - Qemu
+  - GDB
 - GDT
   - All memory is ring 0
   - All memory is ring 3
@@ -20,6 +21,8 @@
   - Heap
   - Malloc/Free
   - New/Delete
+- Multitasking
+  - Frame memory allocator 
 - Data display
   - VGA video
     - Direct video memory
