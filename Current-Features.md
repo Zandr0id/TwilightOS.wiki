@@ -3,7 +3,6 @@
 - Booting
   - Grub
   - Qemu
-  - GDB
 - GDT
   - All memory is ring 0
   - All memory is ring 3
@@ -29,3 +28,4 @@
   - Debug logging
     - Qemu serial port
   - Custom Printf function
+  - GDB
