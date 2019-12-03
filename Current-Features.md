@@ -7,13 +7,13 @@
   - All memory is ring 0
   - All memory is ring 3
 - IDT
-- Exception handling
-  - Div by zero
-  - Double Fault
-  - Etc.
-- Interrupts
-  - Keyboard
-  - Timer
+  - Exception handling
+    - Div by zero
+    - Double Fault
+    - Etc.
+  - Interrupts
+    - Keyboard
+    - Timer
 - Keyboard input
   - PS/2
 - Dynamic Memory
