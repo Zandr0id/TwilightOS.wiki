@@ -13,19 +13,23 @@
     - Etc.
   - Interrupts
     - Keyboard
-    - Timer
+    - Configurable timer
 - Keyboard input
   - PS/2
 - Dynamic Memory
-  - Heap
+  - Kernel Heap
   - Malloc/Free
   - New/Delete
 - Multitasking
   - Frame memory allocator 
 - Data display
-  - VGA video
-    - Direct video memory
+  - VGA video mode
+    - A universal video printing class
   - Debug logging
     - Qemu serial port
-  - Custom Printf function
+  - Custom printf function
   - GDB
+- Beginning LibC
+  - Data containers
+    - Vector
+    - Map
